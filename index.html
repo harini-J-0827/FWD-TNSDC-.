@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J.Harini | Data Analyst Portfolio</title>
+  <style>
+    /* ---------- Global Styles ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ---------- Multi-Colour Animated Background ---------- */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(270deg, #ff6b6b, #facc15, #4ade80, #60a5fa, #a78bfa);
+      background-size: 1000% 1000%;
+      animation: gradientFlow 20s ease infinite;
+      z-index: -1;
+    }
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(10px);
+      padding: 15px 10%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 1.6rem;
+      color: #facc15;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #facc15;
+    }
+
+    /* ---------- Hero Section ---------- */
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 100px 10%;
+      text-align: center;
+      min-height: 90vh;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      color: #fff;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+    }
+    .hero p {
+      margin-bottom: 25px;
+      font-size: 1.2rem;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #facc15;
+      color: #1f2937;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #eab308;
+    }
+
+    /* ---------- Section Styles ---------- */
+    section {
+      padding: 70px 10%;
+      background: rgba(0,0,0,0.4);
+      margin: 30px auto;
+      border-radius: 15px;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #facc15;
+      text-align: center;
+    }
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px) scale(1.03);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* ---------- Contact ---------- */
+    .contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .contact input, .contact textarea {
+      margin-bottom: 15px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .contact button {
+      padding: 12px;
+      background: #facc15;
+      color: #1f2937;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .contact button:hover {
+      background: #eab308;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      color: #facc15;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ---------- Header ---------- -->
+  <header>
+    <h1>J.Harini</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ---------- Hero Section ---------- -->
+  <section class="hero">
+    <div>
+      <h2>Hi, I'm J.Harini 👩‍💻</h2>
+      <p>A passionate <b>Data Analyst</b> skilled in SQL, Python, and Power BI.  
+      I transform raw data into powerful insights with clean visualizations and reports.</p>
+      <a href="#projects" class="btn">See My Work</a>
+    </div>
+  </section>
+
+  <!-- ---------- About ---------- -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      I am J.Harini, a Data Analyst with expertise in <b>data storytelling, visualization, and analytics</b>.  
+      My goal is to help businesses make smarter, data-driven decisions with impactful insights.
+    </p>
+  </section>
+
+  <!-- ---------- Skills ---------- -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">📊 Power BI & Tableau</div>
+      <div class="card">🐍 Python (Pandas, NumPy, Matplotlib)</div>
+      <div class="card">🗄 SQL & Databases</div>
+      <div class="card">📈 Statistics & Data Analysis</div>
+      <div class="card">📉 Excel & Advanced Analytics</div>
+      <div class="card">🤖 Machine Learning (Basics)</div>
+    </div>
+  </section>
+
+  <!-- ---------- Projects ---------- -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>📊 Sales Dashboard</h3>
+        <p>Built a Power BI dashboard to analyze sales and KPIs for faster decision making.</p>
+      </div>
+      <div class="card">
+        <h3>🔍 Churn Prediction</h3>
+        <p>Developed Python ML models to predict customer churn with actionable insights.</p>
+      </div>
+      <div class="card">
+        <h3>📋 Survey Data Insights</h3>
+        <p>Processed survey data with SQL & Excel to generate business strategies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- Contact ---------- -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- ---------- Footer ---------- -->
+  <footer>
+    <p>© 2025 J Harini | Data Analyst Portfolio</p>
+  </footer>
+
+  <!-- ---------- JavaScript ---------- -->
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      alert(`Thank you, ${name}! Your message has been received.`);
+      document.querySelector("form").reset();
+    }
+  </script>
+
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
